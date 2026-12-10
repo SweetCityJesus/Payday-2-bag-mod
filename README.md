@@ -15,6 +15,8 @@ PAYDAY 2/
             ├── money.lua
             └── playercarry.lua
 Launch the game. The mod should be listed in the in-game Mods menu.
+
+
 🗑️ Uninstalling
 
 Delete the DoublePriceCokeBags folder from PAYDAY 2/mods/. Nothing in your save is permanently changed. Prices return to normal as soon as the mod is gone.
